@@ -1,8 +1,8 @@
 # Vishnu Vardhan — Portfolio
 
-GTM Engineer · Content Creator · Visual Designer. Built with Next.js.
+GTM Engineer first, creator second. Built with Next.js.
 
-Pages: `/` (Home), `/gtm` (GTM Engineer), `/video-design` (Video & Design).
+Pages: `/` (Home), `/gtm` (GTM Work), `/work/<project>` (one page per project), `/notebook` (teardowns and notes), `/video-design` (Video & Design).
 
 ## Run it on your computer
 1. Install Node.js 20+ from nodejs.org
@@ -29,6 +29,8 @@ To replace your old portfolio address, deploy into the same Vercel project
 
 ## Editing content
 - Text and sections: `content/home.html`, `content/gtm.html`, `content/video-design.html`
+- Project list (shown on Home and GTM Work): `content/projects.html`
+- Project pages: `content/icp-finder.html`, `flowcrm.html`, `outbound.html`, `lab0.html` · Notebook: `content/notebook.html`
 - Nav, cursor, video viewer: `content/chrome.html`
 - Styles: `app/globals.css` · Animations: `lib/site.js`
 - Videos, posters, photos: `public/media/`

@@ -6,12 +6,12 @@ const SITE = 'https://vishnuvardhan-portfolio-three.vercel.app';
 
 export const metadata = {
   metadataBase: new URL(SITE),
-  title: { default: 'Vishnu Vardhan — GTM Engineer, Creator & Visual Designer', template: '%s — Vishnu Vardhan' },
+  title: { default: 'Vishnu Vardhan — GTM Engineer', template: '%s — Vishnu Vardhan' },
   description:
-    'I build growth systems and make them seen. GTM engineering (Clay, HubSpot, Apollo, n8n), short-form content for 13.5K+ followers, video editing and motion design.',
+    'GTM engineer who builds systems that find the right buyers: ICP, buying signals, lead scoring and outreach with Clay, HubSpot, Apollo and n8n.',
   openGraph: {
-    title: 'Vishnu Vardhan — I build growth systems and make them seen.',
-    description: 'GTM Engineer · Content Creator · Visual Designer',
+    title: 'Vishnu Vardhan — I build systems that find the right buyers.',
+    description: 'GTM Engineer · Outbound & RevOps systems · Also a creator',
     images: ['/og.jpg'],
     type: 'website',
   },

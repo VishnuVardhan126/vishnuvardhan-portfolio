@@ -1,0 +1,45 @@
+<header class="phero proj">
+  <div class="crumbs rv"><a href="/" class="back" data-go="home"><span class="ar">←</span>Back to home</a><span class="trail"><a href="/" data-go="home">Home</a> &nbsp;/&nbsp; <b>Notebook</b></span></div>
+  <h1 class="words" data-words>What I'm learning, <i style="display:inline">in the open.</i></h1>
+  <p class="lead rv d2">I'm learning GTM engineering by taking real companies apart and building the fix. These are my notes.</p>
+</header>
+<section class="blk" style="padding-top:40px">
+  <div class="eyebrow rv">Teardowns</div>
+  <h2 class="rv d1">Looking for <i>revenue leaks.</i></h2>
+  <article class="tear rv">
+    <div><h3>Freshworks</h3><p class="csub">The leak that mostly wasn't one</p>
+      <p>Net dollar retention shows how much existing customers spend compared with a year ago. The reported number went from 108% to 104% in two quarters, which looks like customers pulling back.</p>
+      <p>Then I removed currency changes. The line is almost flat. <b>Most of the "drop" was exchange rates.</b></p>
+      <p class="less"><b>My rule now:</b> check the constant-currency number before calling something a leak.</p>
+      <p class="src">Sources: Freshworks earnings releases, <a href="https://ir.freshworks.com/files/doc_earnings/2025/q4/earnings-result/Earnings-Release-Q4-2025.pdf" target="_blank" rel="noopener">Q4 2025</a> and <a href="https://s21.q4cdn.com/987526491/files/doc_earnings/2026/q2/earnings-result/Earnings-Release-Q2-2026.pdf" target="_blank" rel="noopener">Q2 2026</a>; <a href="https://www.fool.com/earnings/call-transcripts/2026/02/11/freshworks-frsh-q4-2025-earnings-call-transcript/" target="_blank" rel="noopener">Q4 2025 call</a></p></div>
+    <svg viewBox="0 0 420 270" class="ndr" role="img" aria-label="Net dollar retention. Reported: 108, 106, 104 percent. Constant currency: 104, 105, 105 percent.">
+      <g stroke="#DCD6CB"><path d="M40 50H380M40 110H380M40 170H380"/></g>
+      <path d="M60 50L210 110L360 170" fill="none" stroke="#C8553D" stroke-width="3"/><path d="M60 170L210 140L360 140" fill="none" stroke="#151515" stroke-width="3"/>
+      <g fill="#C8553D"><circle cx="60" cy="50" r="5"/><circle cx="210" cy="110" r="5"/><circle cx="360" cy="170" r="5"/></g><g fill="#151515"><circle cx="60" cy="170" r="5"/><circle cx="210" cy="140" r="5"/><circle cx="360" cy="140" r="5"/></g>
+      <g font-family="Inter" font-size="15" font-weight="600" text-anchor="middle"><g fill="#B0432C"><text x="60" y="36">108%</text><text x="210" y="96">106%</text><text x="360" y="195">104%</text></g><g fill="#151515"><text x="60" y="195">104%</text><text x="210" y="165">105%</text><text x="360" y="126">105%</text></g></g>
+      <g font-family="Inter" font-size="14" fill="#6E6A63" text-anchor="middle"><text x="60" y="232">Q4 2025</text><text x="210" y="232">Q1 2026</text><text x="360" y="232">Q2 2026</text></g>
+      <g font-family="Inter" font-size="14" font-weight="500"><text x="40" y="262" fill="#B0432C">● As reported</text><text x="165" y="262" fill="#151515">● Without currency changes</text></g>
+    </svg>
+  </article>
+  <article class="tear one rv">
+    <div><h3>Chargebee</h3><p class="csub">Hard setup may lead to early churn</p></div>
+    <div class="chain">
+      <div><span>What I saw</span><p>Billing software touches invoices, tax and migration. I found no training academy, and customer support came up often in G2 reviews when I looked in November 2026.</p></div>
+      <div><span>Likely leak</span><p>New customers get stuck during setup, raise tickets and leave early. This is my hypothesis, not a confirmed fact.</p></div>
+      <div><span>What I'd build</span><p>An alert that spots stalled setup plus rising tickets, messages the success manager on Slack and sends the right help guide.</p></div>
+      <div><span>How I'd measure it</span><p>Churn in the first six months, time to finish setup, and tickets per new customer.</p></div>
+    </div>
+  </article>
+</section>
+<section class="blk" style="padding-top:20px">
+  <div class="eyebrow rv">Learning log</div>
+  <h2 class="rv d1">Notes, <i>by date.</i></h2>
+  <div class="log">
+    <div class="le rv"><time>21 Dec 2026</time><div><h4>Reading an ICP from a website</h4><p>The headline, customer logos, case studies, pricing and job posts tell you who a company really sells to. I used this on Lab0.</p><a class="plink" href="/work/lab0" data-go="lab0">See it in the Lab0 project →</a></div></div>
+    <div class="le rv"><time>21 Dec 2026</time><div><h4>How the ERP world fits together</h4><p>Oracle, SAP and Microsoft make the software. Consulting firms install it for big companies. Lab0 sells to those consulting firms.</p></div></div>
+    <div class="le rv"><time>17 Nov 2026</time><div><h4>Find, convert, keep</h4><p>How a B2B company gets, closes and keeps customers, who owns each stage, and where revenue slips between teams.</p></div></div>
+    <div class="le rv"><time>17 Nov 2026</time><div><h4>From lead to deal</h4><p>What separates a lead, a marketing-qualified lead and a sales-qualified lead, and how BANT helps qualify a deal.</p></div></div>
+    <div class="le nx rv"><time>Next</time><div><h4>A company teardown agent</h4><p>Give it a list of companies. It reads their homepage, pricing and careers pages and reports how they sell, with sources.</p></div></div>
+  </div>
+</section>
+<div class="band rv"><h3>Want this kind of thinking <i>on your team?</i></h3><a href="/#contact" class="btn" data-go="contact">Get in touch →</a></div>
